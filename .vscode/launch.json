@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "1. Generate JSON",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main_code.py",
+            "args": [
+                "generate_json"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "2. Run Web App",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "streamlit",
+            "args": [
+                "run",
+                "${workspaceFolder}/main_code.py"
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+  "Video 2.mp4": {
+    "status": "API_SUCCESS",
+    "target_language": "Chinese",
+    "processing_time_seconds": 7.07,
+    "results": {
+      "Formal": {
+        "text": "镜头缓缓扫过室内空间，依次展示白色瓷砖地面、红色木门、彩色图案地垫、铺着条纹桌布的桌子，以及带有蓝色花纹床罩的床铺和深色玻璃柜。",
+        "confidence": 0.85
+      },
+      "Sarcastic": {
+        "text": "哇，这段视频真是信息量巨大——从一扇红门到一块地垫，再到一张堆满杂物的桌子，最后是一张床和一个柜子，堪称史诗级家居巡游。",
+        "confidence": 0.82
+      },
+      "Humorous Tech": {
+        "text": "画面以低帧率进行室内环境扫描，依次采集到门、地垫、桌子、床和柜子的视觉数据，渲染效果略显抖动，但资产加载完整。",
+        "confidence": 0.78
+      },
+      "Humorous Non-Tech": {
+        "text": "镜头像迷路一样在屋里转圈：先看门，再看地上的小垫子，接着盯着一堆书本和瓶瓶罐罐，最后才想起来床上还躺着一位主角。",
+        "confidence": 0.8
+      }
+    }
+  },
+  "WhatsApp Video 2026-07-07 at 2.51.21 PM.mp4": {
+    "status": "API_SUCCESS",
+    "target_language": "Chinese",
+    "processing_time_seconds": 4.6,
+    "results": {
+      "Formal": {
+        "text": "室内场景中，一张铺着浅色桌布的小桌靠墙摆放，桌上摆放着相框、装饰品和小物件，桌下地面上放着几个金属容器和一双鞋，整体环境安静整洁。",
+        "confidence": 0.88
+      },
+      "Sarcastic": {
+        "text": "哇，这张桌子真是忙得不可开交——桌上堆满杂物，桌下还藏着鞋子和金属盆，简直是收纳界的'全能选手'。",
+        "confidence": 0.82
+      },
+      "Humorous Tech": {
+        "text": "这台'桌面终端'运行着家庭装饰程序，桌下还挂载了鞋子和金属容器两个外设，散热全靠瓷砖地板。",
+        "confidence": 0.75
+      },
+      "Humorous Non-Tech": {
+        "text": "这张小桌子像是一位沉默的管家，桌上摆满纪念品，桌下还偷偷藏着鞋子和盆子，生怕主人发现它的秘密。",
+        "confidence": 0.8
+      }
+    }
+  },
+  "video.mp4": {
+    "status": "API_SUCCESS",
+    "target_language": "Chinese",
+    "processing_time_seconds": 9.94,
+    "results": {
+      "Formal": {
+        "text": "镜头展示了一张铺着格子布的桌子，上面摆放着一个黑色双肩背包、几瓶饮料、一盒茶叶、一些书籍以及一个红色袋子。镜头随后转向墙面，墙上贴满了粉色和黄色的便签纸以及一张粉色海报。",
+        "confidence": 0.95
+      },
+      "Sarcastic": {
+        "text": "桌上堆满了饮料、零食和书本，看起来像是要去野餐而不是上学。墙上的便签纸多得像要开演唱会，真是个充满'灵感'的房间。",
+        "confidence": 0.92
+      },
+      "Humorous Tech": {
+        "text": "这台'人体外设'的桌面接口严重过载：饮料瓶、零食盒和书本同时挂载，导致系统散热不良。墙上的便签纸则是高频写入的缓存日志，粉色海报则是待机屏保。",
+        "confidence": 0.85
+      },
+      "Humorous Non-Tech": {
+        "text": "这桌子简直是个小卖部！饮料、零食和书本挤在一起，墙上的便签纸多得像贴满了小广告，不知道的还以为在办展销会呢。",
+        "confidence": 0.9
+      }
+    }
+  }
+}
